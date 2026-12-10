@@ -1,0 +1,6 @@
+{
+  "city_zone": "Zone-B",
+  "bin_height_cm": 100,
+  "alert_threshold_pct": 85,
+  "moisture_organic_min": 60
+}
